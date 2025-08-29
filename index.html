@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<title>Ejemplo Interactivo JavaScript</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<h1>Ejemplos interactivos de JavaScript</h1>
+
+	<section>
+			<div style="margin-top: 18px;">
+				<h3>Ejemplo de ordenar el array:</h3>
+				<button id="btnSort">Ordenar frutas (A-Z)</button>
+				<div class="example-output" id="outputSort"></div>
+			</div>
+		<h2>Función: Saludo</h2>
+		<input id="inputNombre" type="text" placeholder="Escribe tu nombre...">
+		<div class="example-output" id="outputSaludo">Hola!</div>
+	</section>
+
+	<section>
+		<h2>Array de frutas</h2>
+			<button id="btnArray">Mostrar frutas</button>
+			<div class="example-output" id="outputArray"></div>
+			<div style="margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center;">
+				<input id="inputAgregar" type="text" placeholder="Agregar fruta..." style="width: 180px;">
+				<button id="btnAgregar">Agregar</button>
+				<button id="btnQuitar">Quitar última</button>
+				<button id="btnQuitarPrimera" style="background:#f59e42;">Quitar primera</button>
+				<input id="inputQuitarIndex" type="number" min="0" style="width: 80px;" placeholder="Índice">
+				<button id="btnQuitarIndex" style="background:#ef4444;">Quitar por índice</button>
+			</div>
+			<div style="margin-top: 12px;">
+				<input id="inputBuscar" type="text" placeholder="Buscar fruta..." style="width: 180px;">
+				<button id="btnBuscar">Buscar</button>
+				<span class="example-output" id="outputBuscar"></span>
+			</div>
+			<div style="margin-top: 18px;">
+				<h3>Ejemplo de ciclo <code>for</code>:</h3>
+				<button id="btnFor">Mostrar frutas con for</button>
+				<div class="example-output" id="outputFor"></div>
+			</div>
+			<div style="margin-top: 18px;">
+				<h3>Ejemplo de <code>forEach</code>:</h3>
+				<button id="btnForEach">Mostrar frutas con forEach</button>
+				<div class="example-output" id="outputForEach"></div>
+			</div>
+	</section>
+
+	<section>
+		<h2>Condicional if</h2>
+		<input id="inputEdad" type="number" min="0" max="120" placeholder="Edad">
+		<div class="example-output" id="outputEdad"></div>
+	</section>
+
+	<script src="script.js"></script>
+</body>
+</html>
